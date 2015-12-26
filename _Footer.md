@@ -1,2 +1,3 @@
 [[Home|Home]]
-Setup > Linux: [[Prerequisites|Linux-Prerequisites]] | [[Configuration|Linux-Configuration]]
+
+**Linux**: [[Prerequisites|Linux-Prerequisites]] | [[Configuration|Linux-Configuration]]
