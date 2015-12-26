@@ -1,4 +1,4 @@
-[[Home|Home]]
+[[Home|StrangeIO-Manual]]
 
 **Linux**: [[Prerequisites|Linux-Prerequisites]] | [[Configuration|Linux-Configuration]]
 
