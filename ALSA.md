@@ -2,7 +2,7 @@ StrangeIO wants to run as fast as it can, so it's best to suspend Pulseaudio (if
 
 ## Configuring a virtual device
 
-ALSA splits all the sound cards on the system into _cards_ and _devices_ (and _subdevices_).  On most modern GNU/Linux systems the **default** device is Pulseaudio which we don't want to use but we also don't want to unhook that -- just work around it -- so we want to create a virtual device which hooks into a specific hardware card's playback device.
+ALSA splits all the sound cards on the system into _cards_ and _devices_ (and _subdevices_).  On most modern Linux systems the **default** device is Pulseaudio which we don't want to use but we also don't want to unhook that -- just work around it -- so we want to create a virtual device which hooks into a specific hardware card's playback device.
 
 ### Find the Card and Device
 
