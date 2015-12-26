@@ -1,0 +1,3 @@
+The CPU has various C-States (Core States) that it can change to when idle, giving different levels of sleep, which enable better power saving. For Intel chips, modern Linux kernels handle the C-States via the Intel driver. The Intel driver will drop the processor into lower states when in brief idle periods until it is needed; at which point the CPU will wind back up and deal with the interrupt. The CPU wind up can take time.
+
+To squeeze as many cycles out of the system when processing in very low latency, we need to stop the CPU dropping into these sleep states.
