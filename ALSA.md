@@ -23,7 +23,38 @@ This is what we're interested in - the PCH card sends the signal to the speakers
     1 [PCH            ]: HDA-Intel - HDA Intel PCH
                           HDA Intel PCH at 0xc3214000 irq 48
 
-Your output will likely look different. The important part is the card we found earlier (PCH) is the card number 1, so we know the card and device we're going to be using is `hw:1,0`.
+Your output will likely look different. The important part is the card we found earlier (PCH) is the card number 1, so we know the card and device we're going to be using is `hw:1,0` -- this will likely be different numbers on your system.
 
 ### Creating virtual device
+We have enough information to create the virtual device. If you don't have the file `~/.asoundrc` in your home directory, create it otherwise continue to edit by adding the following device:
 
+    pcm.strangeio {
+        type plug
+        slave {
+            pcm "hw:1,0"
+        }
+    }
+
+Replacing the `hw:1,0` with whatever card and device you will be using. Finally restart ALSA using:
+
+    alsactl restore
+
+(You will probably have to elevate yourself with `sudo`).
+
+If all went to plan, there should be a new virtual device hooked up to the card and playback device. You can check to see if the settings worked by using:
+
+    speaker-test -Dstrangeio -c2
+
+Because the configuration is in the `.asoundrc` file in your home directory, this device will always be available when you log in with your account.
+
+## Notes
+
+### Suspending and Resuming Pulseaudio
+
+When you're using the device directly you can manually suspend Pulseadio using the command:
+
+    pacmd suspend true
+
+And resuming it with the command:
+
+    pacmd suspend false
