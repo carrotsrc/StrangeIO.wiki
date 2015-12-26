@@ -1,4 +1,7 @@
 Welcome to the StrangeIO Wiki
 
-## Quick Overview
+### Setup
+
+* [[Prerequisite|Linix-Prerequisites]]
+* [[Linux Configuration|Linux-Configuration]]
 
