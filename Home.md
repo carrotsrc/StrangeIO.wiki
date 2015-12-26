@@ -1,4 +1,4 @@
-Welcome to the StrangeIO Manual.
+# StrangeIO Manual
 
 ## Setup
 ### Linux
