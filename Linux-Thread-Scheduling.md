@@ -65,3 +65,10 @@ Which should enable critical threads to be scheduled with a real-time policy `SC
     StrangeIO [rack]: Set schedule policy: 1/3
 
 If it correctly set the policy, otherwise it will give an error about the operation not being permitted.
+
+# Notes
+
+A warning about using real-time scheduling policy:
+
+If there is code in the thread that ends up in a busy loop the system will choke, as the loop is given all the CPU time in the world.**However** if there is code in that ends up in a busy loop - it's probably doing something wrong anyway.
+
