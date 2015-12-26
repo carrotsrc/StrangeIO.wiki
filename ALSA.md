@@ -2,7 +2,7 @@ StrangeIO wants to run as fast as it can, so it's best to suspend Pulseaudio (if
 
 ## Configuring a virtual device
 
-ALSA splits all the sound cards on the system into _cards_ and _devices_.  On most modern GNU/Linux systems the **default** device is Pulseaudio which we don't want to use but we also don't want to unhook that -- just work around it -- so we want to create a virtual device which hooks into a specific hardware card's playback device.
+ALSA splits all the sound cards on the system into _cards_ and _devices_ (and _subdevices_).  On most modern GNU/Linux systems the **default** device is Pulseaudio which we don't want to use but we also don't want to unhook that -- just work around it -- so we want to create a virtual device which hooks into a specific hardware card's playback device.
 
 ### Find the Card and Device
 
@@ -25,8 +25,25 @@ This is what we're interested in - the PCH card sends the signal to the speakers
 
 Your output will likely look different. The important part is the card we found earlier (PCH) is the card number 1, so we know the card and device we're going to be using is `hw:1,0` -- this will likely be different numbers on your system.
 
+You can see more information by checking the device's info file. We want the _playback_ device (pcm0p), not the _capture_ device (pcm0c):
+
+    cat /proc/asound/card1/pcm0p/info
+    card: 1
+    device: 0
+    subdevice: 0
+    stream: PLAYBACK
+    id: ALC3227 Analog
+    name: ALC3227 Analog
+    subname: subdevice #0
+    class: 0
+    subclass: 0
+    subdevices_count: 1
+    subdevices_avail: 1
+
+This will look similar with details of your own hardware
+
 ### Creating virtual device
-We have enough information to create the virtual device. If you don't have the file `~/.asoundrc` in your home directory, create it otherwise continue to edit by adding the following device:
+We have enough information to create the virtual PCM (Pulse Code Modulation) device. If you don't have the file `~/.asoundrc` in your home directory, create it otherwise continue to edit by adding the following device:
 
     pcm.strangeio {
         type plug
