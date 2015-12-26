@@ -1,4 +1,4 @@
-StrangeIO wants to run as fast as it can, so it's best to suspend Pulseaudio and interface directly with the driver.
+StrangeIO wants to run as fast as it can, so it's best to suspend Pulseaudio (if you run it) and interface directly with the driver.
 
 ## Configuring a virtual device
 
