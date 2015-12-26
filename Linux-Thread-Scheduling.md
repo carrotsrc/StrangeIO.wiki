@@ -5,6 +5,7 @@ When StrangeIO is configured to run at very low latencies the usual policy can c
 ## Configuring real-time policy
 
 You have two options:
+
 1. Enable a user to change the scheduling policy
 2. Create a group that can change the scheduling policy
 
@@ -40,3 +41,23 @@ Add the following line:
     @strangeio - rtprio 20
 
 substituting _strangeio_ with the group name. This says that the hard and soft real-time thread priority limit is 20 (out of 99).
+
+## Checking Policy
+
+The check that the policy limits are in place (you may need to restart the system) you can use the following command:
+
+    ulimit -r
+    20
+
+Which tells us the real-time priority is 20.
+
+## Configuring StrangeIO
+
+Finally we can configure StrangeIO. In the `system.linux` category`, we can set `sched_policy` to `SCHED_FIFO` and the `sched_priority` to something like `3`. The system category looks something like this:
+
+    "linux": {
+        "sched_policy" : "SCHED_FIFO",
+        "sched_priority" : 3
+    }
+
+Which should enable critical threads to be scheduled with a real-time policy `SCHED_FIFO`.
