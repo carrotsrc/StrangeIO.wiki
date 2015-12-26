@@ -2,7 +2,7 @@ There is some configuration required to run StrangeIO on a Linux system, especia
 
 #### Basic Configuration
 * [[ALSA]]
-* [[Rack Config|Rack-Configuration]]
+* [[Rack Configuration|Rack-Configuration]]
 
 #### Advanced Configuration
 
