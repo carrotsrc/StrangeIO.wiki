@@ -32,3 +32,11 @@ Add the following line:
     user - rtprio 20
 
 substituting _user_ with the username. This says that the hard and soft real-time thread priority limit is 20 (out of 99).
+
+#### Group
+
+Add the following line:
+
+    @strangeio - rtprio 20
+
+substituting _strangeio_ with the group name. This says that the hard and soft real-time thread priority limit is 20 (out of 99).
