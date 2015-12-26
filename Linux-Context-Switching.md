@@ -27,4 +27,4 @@ To keep the processor active, you can switch it into a `polling` idle state.
 
     intel_idle.max_cstate=0 idle=poll
 
-This will keep the processor cycling in C0, constantly polling to see if it is needed; the result is the very lowest latency for wake-up and context switching between threads at the expense of higher power usage. You use the 
+This will keep the processor cycling in C0, constantly polling to see if it is needed; the result is the very lowest latency for wake-up and context switching between threads at the expense of higher power usage.
