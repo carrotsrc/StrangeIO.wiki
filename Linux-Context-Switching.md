@@ -7,4 +7,4 @@ Check what driver is being used:
 
 ## Speeding up threads
 
-To squeeze as many cycles out of the system when processing in very low latency, we need to stop the CPU dropping into these sleep states.
+To squeeze as many cycles out of the system when processing in very low latency, we need to stop the CPU dropping into these sleep states. To do this we  configure the kernel to override the driver by using parameters on boot-up.
