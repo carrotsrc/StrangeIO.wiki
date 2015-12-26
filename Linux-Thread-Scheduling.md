@@ -19,9 +19,9 @@ If you go for option 2 -- first create a group and then add the users who will h
 
 The user or group needs to have the privilege to run real-time threads. You can give a user or group the ability by adding a configuration file or by editing the _limits.conf_ file. (Fedora, for example, has config files in `/etc/security/limits.d/`):
 
-   vim /etc/sucurity/limits.d/96-strangeio.conf
-   or
-   vim /etc/security/limits.conf
+    vim /etc/sucurity/limits.d/96-strangeio.conf
+    or
+    vim /etc/security/limits.conf
 
 You probably have to be elevated by `sudo`.
 
