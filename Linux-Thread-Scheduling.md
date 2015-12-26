@@ -26,7 +26,7 @@ The user or group needs to have the privilege to run real-time threads. You can 
 
 You probably have to be elevated by `sudo`.
 
-#### User
+#### User Option
 
 Add the following line:
 
@@ -34,7 +34,7 @@ Add the following line:
 
 substituting _user_ with the username. This says that the hard and soft real-time thread priority limit is 20 (out of 99).
 
-#### Group
+#### Group Option
 
 Add the following line:
 
@@ -44,7 +44,7 @@ substituting _strangeio_ with the group name. This says that the hard and soft r
 
 ## Checking Policy
 
-The check that the policy limits are in place (you may need to restart the system) you can use the following command:
+Then check that the policy limits are in place (you may need to restart the system) you can use the following command:
 
     ulimit -r
     20
@@ -60,4 +60,8 @@ Finally we can configure StrangeIO. In the `system.linux` category, we can set `
         "sched_priority" : 3
     }
 
-Which should enable critical threads to be scheduled with a real-time policy `SCHED_FIFO`.
+Which should enable critical threads to be scheduled with a real-time policy `SCHED_FIFO`. A bare-bones rack will print:
+
+    StrangeIO [rack]: Set schedule policy: 1/3
+
+If it correctly set the policy, otherwise it will give an error about the operation not being permitted.
