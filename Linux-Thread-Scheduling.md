@@ -49,11 +49,11 @@ The check that the policy limits are in place (you may need to restart the syste
     ulimit -r
     20
 
-Which tells us the real-time priority is 20.
+Which tells us the real-time priority limit is 20.
 
 ## Configuring StrangeIO
 
-Finally we can configure StrangeIO. In the `system.linux` category`, we can set `sched_policy` to `SCHED_FIFO` and the `sched_priority` to something like `3`. The system category looks something like this:
+Finally we can configure StrangeIO. In the `system.linux` category, we can set `sched_policy` to `SCHED_FIFO` and the `sched_priority` to something like `3`. The system category looks something like this:
 
     "linux": {
         "sched_policy" : "SCHED_FIFO",
