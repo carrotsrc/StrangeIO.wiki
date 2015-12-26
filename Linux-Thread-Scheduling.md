@@ -4,5 +4,5 @@ When StrangeIO is configured to run at very low latencies the usual policy can c
 
 ## Configuring real-time policy
 
-### Create group for policy
+### Set user policy
 The user needs to have the privilege to run real-time threads. You can give a user the ability by editing the limits.conf configuration file.
