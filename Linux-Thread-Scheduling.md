@@ -4,6 +4,31 @@ When StrangeIO is configured to run at very low latencies the usual policy can c
 
 ## Configuring real-time policy
 
-### Set user policy
+You have two options:
+1. Enable a user to change the scheduling policy
+2. Create a group that can change the scheduling policy
 
-The user needs to have the privilege to run real-time threads. You can give a user the ability by editing the limits.conf configuration file.
+### Create Group (Optional)
+
+If you go for option 2 -- first create a group and then add the users who will have privileges to that group:
+
+    groupadd strangeio
+    usermod -aG strangeio user
+
+### Set Policy
+
+The user or group needs to have the privilege to run real-time threads. You can give a user or group the ability by adding a configuration file or by editing the _limits.conf_ file. (Fedora, for example, has config files in `/etc/security/limits.d/`):
+
+   vim /etc/sucurity/limits.d/96-strangeio.conf
+   or
+   vim /etc/security/limits.conf
+
+You probably have to be elevated by `sudo`.
+
+#### User
+
+Add the following line:
+
+    user - rtprio 20
+
+substituting _user_ with the username. This says that the hard and soft real-time thread priority limit is 20 (out of 99).
