@@ -1,12 +1,12 @@
 ### Running
 
-The system depends on:
+The bare-bones system depends on:
 
 * ALSA
 
 ### Building
 
-The build process depends on:
+The bare-bones build process depends on:
 
 * C++14 compiler
 * ALSA
