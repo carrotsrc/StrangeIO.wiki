@@ -13,3 +13,8 @@ This category is for system based settings, from threads to operating system spe
 ### system.linux
 
 **sched_policy** : _(string)_ The scheduler policy to use (SCHED_OTHER, SCHED_IDLE, SCHED_BATCH, SCHED_FIFO, SCHED_RR)
+**sched_priority** : _(integer)_ The priority of the thread, either rtprio (0 to 99) or nice (-20 - 20)
+
+## midi
+
+The settings for integrating and configuring a midi device
