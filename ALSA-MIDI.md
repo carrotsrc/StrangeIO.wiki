@@ -10,4 +10,8 @@ Here we use the device ID `hw:2,0,0` in the configuration. We can then select it
 		"LaunchControl" : {
 			"port" : "hw:2,0,0"
 		}
-	},
+	}
+
+If the controller is successfully detected, StrangeIO will display:
+
+    Midi [LaunchControl]: Started
