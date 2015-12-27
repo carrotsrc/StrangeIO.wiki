@@ -1,7 +1,8 @@
 There is some configuration required to run StrangeIO on a Linux system, especially if you're pushing for very low latency pipelines.
 
 #### Basic Configuration
-* [[ALSA]]
+* [[ALSA Virtual Device|ALSA]]
+* [[ALSA MIDI Controller|ALSA-MIDI]]
 * [[Rack Configuration|Rack-Configuration]]
 
 #### Advanced Configuration
