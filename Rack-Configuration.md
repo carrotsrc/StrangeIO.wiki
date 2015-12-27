@@ -2,6 +2,14 @@ The rack configuration is currently done by editing the `.cfg` file, which is a 
 
 There are currently a few options that can be used to tune StrangeIO, depending on needs; These options will increase over time.
 
-# System Category
+## system
 
 _"system" : { }_
+
+This category sets system based options
+
+### system.threads
+
+_"threads" : { }
+
+**workers** : integer number of worker threads in the pool
