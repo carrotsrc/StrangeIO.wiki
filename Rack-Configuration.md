@@ -4,12 +4,12 @@ There are currently a few options that can be used to tune StrangeIO, depending 
 
 ## system
 
-_"system" : { }_
-
-This category sets system based options
+This category is for system based settings, from threads to operating system specific options
 
 ### system.threads
 
-_"threads" : { }_
+**workers** : _(integer)_ Number of worker threads in the pool
 
-**workers** : _(integer)_ number of worker threads in the pool
+### system.linux
+
+**sched_policy** : _(string)_ The scheduler policy to use (SCHED_OTHER, SCHED_IDLE, SCHED_BATCH, SCHED_FIFO, SCHED_RR)
