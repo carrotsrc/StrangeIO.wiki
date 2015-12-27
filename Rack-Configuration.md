@@ -10,6 +10,6 @@ This category sets system based options
 
 ### system.threads
 
-_"threads" : { }
+_"threads" : { }_
 
-**workers** : integer number of worker threads in the pool
+**workers** : _(integer)_ number of worker threads in the pool
