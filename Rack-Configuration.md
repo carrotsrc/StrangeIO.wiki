@@ -1,6 +1,6 @@
-The rack configuration is currently done by editing the `.cfg` file, which is a JSON formatted confiuraiton file.
+The rack configuration is currently done by editing the `.cfg` file, which is a JSON formatted configuration file.
 
-There are currently a few options that can be used to tune StrangeIO, depending on needs; These options will increase over time.
+There are currently a few options that can be used to tune StrangeIO, depending on needs; These options will increase over time. See the [[Example|Linux-Cfg-Example]] file for more details.
 
 ## system
 
