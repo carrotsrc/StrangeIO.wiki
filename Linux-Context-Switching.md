@@ -11,7 +11,7 @@ Here the intel_idle driver is in use.
 
 ## Speedy Context Switches
 
-To squeeze as many cycles out of the system when processing in very low latency, we need to stop the CPU dropping into these deeper sleep states. To do this we configure the kernel to override the driver by using parameters on boot-up.
+To squeeze as much speed out of the system when processing in very low latency, we can stop the CPU dropping into these deeper sleep states. To do this we configure the kernel to override the driver by using parameters on boot-up.
 
 ### C-State Managed by BIOS
 
@@ -20,6 +20,12 @@ To switch off the driver and hand over c-state management to the BIOS firmware, 
     intel_idle.max_cstate=0
 
 This will likely result in the core dropping from the `C0` running state down to the `C1` idle state when inactive. The wake-up latency isn't too bad in this state.
+
+_edit_:
+
+RedHat recommend:
+
+    processor.max_cstate=1
 
 ### Keep the CPU in C0
 
