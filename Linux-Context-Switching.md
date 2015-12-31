@@ -21,9 +21,7 @@ To switch off the driver and hand over c-state management to the BIOS firmware, 
 
 This will likely result in the core dropping from the `C0` running state down to the `C1` idle state when inactive. The wake-up latency isn't too bad in this state.
 
-_edit_:
-
-RedHat recommend:
+_edit_ -- RedHat recommend:
 
     processor.max_cstate=1
 
