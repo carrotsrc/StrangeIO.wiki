@@ -1,0 +1,1 @@
+Kernel routines can supersede and block user-space real-time policy threads which can cause severe latencies on waking up the threads.
