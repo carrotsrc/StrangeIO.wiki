@@ -9,4 +9,4 @@ There is some configuration required to run StrangeIO on a Linux system, especia
 
 * [[Real-Time Scheduling|Linux-Thread-Scheduling]]
 * [[Low Latency Context Switching|Linux-Context-Switching]]
-* [[Preemptable Kernel|Linux-Preemptable-Kernel]]
+* [[Preemptible Kernel|Linux-Preemptible-Kernel]]
