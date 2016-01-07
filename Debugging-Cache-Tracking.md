@@ -1,1 +1,1 @@
-You can build StrangeIO with cache tracking enabled. This will log the production, transportation and consumption of [[cache_ptr]] objects, which contain a pointer to a block of the preallocated cache.
+You can build StrangeIO with cache tracking enabled. This will log the production, transportation and consumption of [[cache_ptr]] objects as they are used in the system, allowing easier ways of debugging cache draining problems.
