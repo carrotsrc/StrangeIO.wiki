@@ -17,7 +17,7 @@ The AC cycle is where all the sample processing occurs, so it must be as fast as
 
 ## Sync
 
-The sync cycle is where units syncronise various aspects of their profile with either units upstream, downstream, or the entire rack. The former are upstream and line syncs, the latter is a global sync. The name of the sync is in relation to the receiving unit. The follow is the order of resync.
+The sync cycle is where units syncronise various aspects of their [[profile|Sync-Profile]] with either units upstream, downstream, or the entire rack. The former are upstream and line syncs, the latter is a global sync. The name of the sync is in relation to the receiving unit. The follow is the order of resync.
 
 _(Note that not all types of sync -- if any -- may occur on a cycle, it depends on what units have triggered in their AC cycle)_
 
