@@ -3,13 +3,13 @@ The **sync profiles** are reflections of the state of either a unit, the line th
 # Details
 
 A profile consists of:
-* **latency** periods of latency
-* **channels** number of channles
-* **fs** the sample rate in Hz
-* **bpm** number of beats per minute of the track
-* **drift** +/- percentage drift caused by resampling (normalised)
-* **jumps** number of units down the line
-* **state** active state of the unit/line/rack
+* **latency** -- periods of latency
+* **channels** -- number of channles
+* **fs** -- the sample rate in Hz
+* **bpm** -- number of beats per minute of the track
+* **drift** -- +/- percentage drift caused by resampling (normalised)
+* **jumps** -- number of units down the line
+* **state** -- active state of the unit/line/rack
 
 #### Unit Profile
 
