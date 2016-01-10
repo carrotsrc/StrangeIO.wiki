@@ -1,4 +1,4 @@
-**namespace** strangeio::routine::debug::scoped_timer
+**namespace** `strangeio::routine::debug::scoped_timer`
 
 An object that can be used to time scopes of code.
 
