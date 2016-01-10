@@ -1,6 +1,13 @@
 The rack performs a cycle every period, whenever there is a trigger for more samples to be sent to the sound card buffer.
 
 The cycle consists of:
+* AC
+* Sync
+** Upstream
+** Global
+** Line/Downstream
+
+# Details
 
 ## AC
 
