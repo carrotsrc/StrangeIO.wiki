@@ -4,7 +4,7 @@ The **sync profiles** are reflections of the state of either a unit, the line th
 
 A profile consists of:
 * **latency** -- periods of latency
-* **channels** -- number of channles
+* **channels** -- number of channels for the audio stream
 * **fs** -- the sample rate in Hz
 * **bpm** -- number of beats per minute of the track
 * **drift** -- +/- percentage drift caused by resampling (normalised)
