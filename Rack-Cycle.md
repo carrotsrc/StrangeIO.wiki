@@ -3,9 +3,9 @@ The rack performs a cycle every period, whenever there is a trigger for more sam
 The cycle consists of:
 * AC
 * Sync
-** Upstream
-** Global
-** Line/Downstream
+   * Upstream
+   * Global
+   * Line/Downstream
 
 # Details
 
