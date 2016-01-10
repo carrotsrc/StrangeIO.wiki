@@ -6,7 +6,7 @@ The cycle consists of:
 
 This is the active downstream push of samples (if there are any) through the daisychain of units. If there are multiple [[mainline|Mainline-Unit]] units, it will sequentially cycle each daisychain. This will likely be improved to run the daisychains in parallel.
 
-The AC cycle is where the all the sample processing occurs, so it must be as fast as possible. During this process, units can change state and trigger various forms of resync, which will occur next in the cycle.
+The AC cycle is where all the sample processing occurs, so it must be as fast as possible. During this process, units can change state and trigger various forms of resync, which will occur next in the cycle.
 
 ## Sync
 
