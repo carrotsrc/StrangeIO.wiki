@@ -2,4 +2,4 @@
 
 **Linux**: [[Prerequisites|Linux-Prerequisites]] | [[Configuration|Linux-Configuration]]
 
-**StrangeIO**: [[Configuration|Rack-Configuration]] | [[Rack Cycle|Rack-Cycle]]
+**StrangeIO**: [[Configuration|Rack-Configuration]] | [[Design|Design]] | [[Debugging]]
