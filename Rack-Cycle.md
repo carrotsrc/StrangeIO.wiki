@@ -2,7 +2,7 @@ The rack performs a cycle every period, whenever there is a trigger for more sam
 
 The cycle consists of:
 
-## AC Cycle
+## AC
 
 This is the active downstream push of samples (if there are any) through the daisychain of units. If there are multiple [[mainline|Mainline-Unit]] units, it will sequentially cycle each daisychain. This will likely be improved to run the daisychains in parallel.
 
@@ -10,7 +10,9 @@ The AC cycle is where the all the sample processing occurs, so it must be as fas
 
 ## Sync
 
-The sync cycle is where units syncronise various aspects of their profile with either units upstream, downstream, or the entire rack. The former are upstream and line syncs, the latter is a global sync. The follow is the order of resync. Note that not all types of sync -- if any -- may occur on a cycle, it depends on what units have triggered in their AC cycle.
+The sync cycle is where units syncronise various aspects of their profile with either units upstream, downstream, or the entire rack. The former are upstream and line syncs, the latter is a global sync. The name of the sync is in relation to the receiving unit. The follow is the order of resync.
+
+_(Note that not all types of sync -- if any -- may occur on a cycle, it depends on what units have triggered in their AC cycle)_
 
 #### Upstream
 
